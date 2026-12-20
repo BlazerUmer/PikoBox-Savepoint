@@ -21,6 +21,11 @@ export/
 *.x86_64
 *.zip
 
+# Addons & WakaTime
+addons/
+*wakatime*
+.wakatime*
+
 # Editor, OS and temp files
 .vscode/
 .idea/
